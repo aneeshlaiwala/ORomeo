@@ -1,0 +1,1713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trailer Analysis: O' Romeo | Insights3D</title>
+    <style>
+        /* Base styles - Neo-Noir Dark Theme */
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background:linear-gradient(135deg,#0d0d0d 0%,#1a1a2e 50%,#16213e 100%);
+            color:#e0e0e0;
+            line-height:1.7;
+            padding: 20px;
+        }
+        .container{
+            max-width:1400px;
+            margin:0 auto;
+            background: linear-gradient(180deg, #1a1a1a 0%, #0f0f0f 100%);
+            box-shadow:0 20px 60px rgba(139,0,0,.4), 0 0 100px rgba(139,0,0,.1);
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid rgba(139,0,0,.3);
+        }
+
+        /* Header - Blood Red Noir Style */
+        .header{
+            background:linear-gradient(135deg,#8B0000 0%,#4a0000 50%,#1a0000 100%);
+            color:#fff;
+            padding:30px 30px 25px 30px;
+            text-align:center;
+            position:relative;
+            overflow:hidden
+        }
+        .header::before{
+            content:'';
+            position:absolute;
+            inset:0;
+            background: 
+                radial-gradient(ellipse at 20% 80%, rgba(139,0,0,0.4) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(100,0,0,0.3) 0%, transparent 50%),
+                url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><filter id=%22noise%22><feTurbulence baseFrequency=%220.9%22 numOctaves=%223%22 stitchTiles=%22stitch%22/></filter></defs><rect width=%22100%22 height=%22100%22 filter=%22url(%23noise)%22 opacity=%220.08%22/></svg>');
+            opacity: 0.7;
+        }
+        .header::after{
+            content:'';
+            position:absolute;
+            bottom:0;
+            left:0;
+            right:0;
+            height:4px;
+            background: linear-gradient(90deg, transparent, #ff0000, #8B0000, #ff0000, transparent);
+        }
+        .brand-name{
+            font-family: 'Segoe UI', sans-serif;
+            font-size:1.5em;
+            font-weight:800;
+            margin-top:12px;
+            position:relative;
+            z-index:2;
+            text-shadow: 0 0 20px rgba(255,0,0,0.5);
+        }
+        .story-title {
+            font-family: 'Georgia', serif;
+            font-size: 2.2em;
+            font-weight: 700;
+            color: #ffffff;
+            text-shadow: 0 0 30px rgba(139,0,0,0.8), 0 2px 4px rgba(0,0,0,0.8);
+            margin-top: 10px;
+            position: relative;
+            z-index: 2;
+            letter-spacing: 3px;
+        }
+        .director-credit {
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 1.0em;
+            font-weight: 500;
+            color: #cccccc;
+            margin-top: 8px;
+            position: relative;
+            z-index: 2;
+            font-style: italic;
+        }
+        .report-subtitle{
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 1.1em;
+            font-weight: 600;
+            opacity: .9;
+            margin-top: 8px;
+            position:relative;
+            z-index:2;
+            margin-bottom: 15px; 
+            color: #ff6666;
+        }
+        .tagline {
+            font-size: 0.9em;
+            color: #888;
+            font-style: italic;
+            margin-top: 5px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        /* Footer */
+        .footer{
+            background: linear-gradient(135deg, #4a0000 0%, #1a0000 100%);
+            color:#fff;
+            padding:25px 30px;
+            text-align:center;
+            border-top: 2px solid #8B0000;
+        }
+        .footer h3 {
+            font-size:1.5em;
+            margin-bottom:10px;
+            font-family: 'Segoe UI', sans-serif;
+            color: #ff6666;
+        }
+        .footer a {
+            color: #ff9999;
+        }
+        
+        /* Cube - Red/Dark Theme */
+        .logo-container{
+            display:inline-block;
+            margin-bottom:10px;
+            perspective:1000px;
+            position:relative;
+            z-index:2;
+            background: rgba(139, 0, 0, 0.3);
+            border-radius: 50%;
+            padding: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(139, 0, 0, 0.4);
+            border: 1px solid rgba(255,0,0,0.2);
+        }
+        .cube{
+            --cube-size:60px;
+            width:var(--cube-size);
+            height:var(--cube-size);
+            position:relative;
+            transform-style:preserve-3d;
+            animation:rotateCube 8s infinite linear
+        }
+        @keyframes rotateCube{
+            0%{transform:rotateX(0) rotateY(0)}
+            100%{transform:rotateX(360deg) rotateY(360deg)}
+        }
+        .cube-face{
+            position:absolute;
+            width:var(--cube-size);
+            height:var(--cube-size);
+            border:3px solid rgba(255,100,100,.85);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:calc(var(--cube-size) * 0.3);
+            font-weight:800;
+            color:#fff;
+            box-shadow: 0 4px 15px rgba(139, 0, 0, 0.5);
+        }
+        .front{background:linear-gradient(135deg,rgba(139,0,0,.95),rgba(100,0,0,.95));transform:translateZ(calc(var(--cube-size)/2))}
+        .back{background:linear-gradient(135deg,rgba(50,50,50,.95),rgba(30,30,30,.95));transform:rotateY(180deg) translateZ(calc(var(--cube-size)/2))}
+        .left{background:linear-gradient(135deg,rgba(70,30,30,.95),rgba(50,20,20,.95));transform:rotateY(-90deg) translateZ(calc(var(--cube-size)/2))}
+        .right{background:linear-gradient(135deg,rgba(100,40,40,.95),rgba(80,30,30,.95));transform:rotateY(90deg) translateZ(calc(var(--cube-size)/2))}
+        .top{background:linear-gradient(135deg,rgba(180,0,0,.95),rgba(139,0,0,.95));transform:rotateX(90deg) translateZ(calc(var(--cube-size)/2))}
+        .bottom{background:linear-gradient(135deg,rgba(40,40,50,.95),rgba(30,30,40,.95));transform:rotateX(-90deg) translateZ(calc(var(--cube-size)/2))}
+        
+        /* Content Styles - Dark Theme */
+        .report-content {
+            background: linear-gradient(180deg, #1a1a1a 0%, #0f0f0f 100%);
+        }
+        .tab-container {
+            display: flex;
+            background: linear-gradient(180deg, #1f1f1f 0%, #151515 100%);
+            border-bottom: 2px solid #4a0000;
+            flex-wrap: wrap; 
+        }
+        .tab-button {
+            padding: 15px 10px; 
+            cursor: pointer;
+            background-color: transparent;
+            border: none;
+            outline: none;
+            font-size: 0.85em; 
+            font-weight: 600;
+            color: #999;
+            transition: all 0.3s;
+            flex-grow: 1;
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+            min-width: 80px;
+        }
+        .tab-button:hover {
+            background-color: rgba(139,0,0,0.2);
+            color: #ff6666;
+        }
+        .tab-button.active {
+            background-color: #1a1a1a;
+            color: #ff4444;
+            border-bottom: 3px solid #ff0000;
+            margin-bottom: -2px;
+            text-shadow: 0 0 10px rgba(255,0,0,0.5);
+        }
+
+        .tab-content {
+            display: none;
+            padding: 30px 40px;
+            animation: fadeIn 0.5s;
+            background: #1a1a1a;
+            color: #e0e0e0;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        h2 {
+            color: #ff4444;
+            border-bottom: 2px solid #4a0000;
+            padding-bottom: 10px;
+            margin-top: 0;
+            font-size: 2.0em;
+            margin-bottom: 25px;
+            text-shadow: 0 0 15px rgba(255,0,0,0.3);
+        }
+        h3 {
+            color: #ff6666;
+            margin-top: 25px;
+            font-size: 1.4em;
+            margin-bottom: 15px;
+        }
+        h4 {
+            color: #cc9999;
+            margin-top: 20px;
+            font-size: 1.2em;
+            margin-bottom: 12px;
+        }
+        .analysis-section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: linear-gradient(135deg, #1f1f1f 0%, #151515 100%);
+            border-radius: 10px;
+            border-left: 4px solid #8B0000;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        
+        .swot-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .swot-card {
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid;
+            background: #1a1a1a;
+        }
+        .swot-card.strength {
+            background: linear-gradient(135deg, #1a2f1a 0%, #0f1f0f 100%);
+            border-left-color: #27ae60;
+        }
+        .swot-card.weakness {
+            background: linear-gradient(135deg, #2f1a1a 0%, #1f0f0f 100%);
+            border-left-color: #e74c3c;
+        }
+        .swot-card.opportunity {
+            background: linear-gradient(135deg, #1a1a2f 0%, #0f0f1f 100%);
+            border-left-color: #3498db;
+        }
+        .swot-card.threat {
+            background: linear-gradient(135deg, #2f2a1a 0%, #1f1a0f 100%);
+            border-left-color: #f39c12;
+        }
+        .swot-card h4 {
+            margin-top: 0;
+            font-size: 1.2em;
+        }
+        .swot-card.strength h4 { color: #4ade80; }
+        .swot-card.weakness h4 { color: #f87171; }
+        .swot-card.opportunity h4 { color: #60a5fa; }
+        .swot-card.threat h4 { color: #fbbf24; }
+        
+        ul {
+            margin-left: 25px;
+            margin-top: 10px;
+        }
+        li {
+            margin-bottom: 8px;
+            color: #ccc;
+        }
+        li strong {
+            color: #ff9999;
+        }
+        
+        p {
+            color: #ccc;
+            margin-bottom: 15px;
+        }
+        strong {
+            color: #ff9999;
+        }
+        
+        .video-container {
+            text-align: center;
+            padding: 30px;
+        }
+        .youtube-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #FF0000, #8B0000);
+            color: #fff;
+            text-decoration: none;
+            padding: 20px 40px;
+            border-radius: 50px;
+            font-size: 1.2em;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(139,0,0,0.5);
+        }
+        .youtube-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(255,0,0,0.6);
+        }
+        .youtube-icon {
+            margin-right: 10px;
+        }
+        
+        /* Segment Cards */
+        .segment-card {
+            background: linear-gradient(135deg, #1f1f1f 0%, #151515 100%);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid #8B0000;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        .segment-card h4 {
+            color: #ff4444;
+            margin-top: 0;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #4a0000;
+            padding-bottom: 10px;
+        }
+        .segment-time {
+            display: inline-block;
+            background: #4a0000;
+            color: #ff9999;
+            padding: 3px 10px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            margin-bottom: 10px;
+        }
+        
+        /* Character Cards */
+        .character-card {
+            background: linear-gradient(135deg, #252525 0%, #1a1a1a 100%);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 15px;
+            border: 1px solid #333;
+        }
+        .character-card h4 {
+            color: #ff6666;
+            margin-top: 0;
+        }
+        
+        /* Promo Strategy Cards */
+        .promo-card {
+            background: linear-gradient(135deg, #1a1a2f 0%, #0f0f1f 100%);
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 4px solid #3498db;
+        }
+        .promo-card h4 {
+            color: #60a5fa;
+            margin-top: 0;
+        }
+        
+        /* Dialogue Box */
+        .dialogue-box {
+            background: #0f0f0f;
+            border-left: 3px solid #ff4444;
+            padding: 15px 20px;
+            margin: 15px 0;
+            font-style: italic;
+            color: #ffcccc;
+            border-radius: 0 8px 8px 0;
+        }
+        .dialogue-box .speaker {
+            color: #ff6666;
+            font-weight: bold;
+            font-style: normal;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        /* Action Items */
+        .action-item {
+            background: linear-gradient(135deg, #2a1a1a 0%, #1a0f0f 100%);
+            border-radius: 8px;
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            border-left: 4px solid #ff4444;
+            display: flex;
+            align-items: flex-start;
+        }
+        .action-number {
+            background: #8B0000;
+            color: #fff;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        
+        /* Hidden/Symbolic content */
+        .insight-box {
+            background: linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 100%);
+            border: 1px solid #4a0000;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+        .insight-box h4 {
+            color: #ff9999;
+            margin-top: 0;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .tab-button {
+                font-size: 0.75em;
+                padding: 12px 8px;
+                min-width: 70px;
+            }
+            .tab-content {
+                padding: 20px 15px;
+            }
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+        
+        /* Scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4a0000;
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #8B0000;
+        }
+        
+        /* Genre Tags */
+        .genre-tag {
+            display: inline-block;
+            background: linear-gradient(135deg, #4a0000, #2a0000);
+            color: #ff9999;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            margin: 5px;
+            border: 1px solid #8B0000;
+        }
+        
+        /* Cast Grid */
+        .cast-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo-container">
+                <div class="cube cube-template">
+                    <div class="cube-face front">3D</div>
+                    <div class="cube-face back">AI</div>
+                    <div class="cube-face left">i</div>
+                    <div class="cube-face right">3</div>
+                    <div class="cube-face top">🎬</div>
+                    <div class="cube-face bottom">D</div>
+                </div>
+            </div>
+            <div class="brand-name">Insights3D</div>
+            <div class="story-title">O' ROMEO</div>
+            <div class="director-credit">A Vishal Bhardwaj Film • Starring Shahid Kapoor</div>
+            <div class="report-subtitle">AI-Powered Trailer Intelligence Report</div>
+            <div class="tagline">"Inspired by True Events" • Neo-Noir Meets The Modern Western</div>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <div class="tab-container">
+            <button class="tab-button active" onclick="openTab(event, 'synopsis')">🎬 Trailer Synopsis</button>
+            <button class="tab-button" onclick="openTab(event, 'directors-cut')">🎬 Director's Cut</button>
+            <button class="tab-button" onclick="openTab(event, 'story-pulse')">🧩 Story Pulse</button>
+            <button class="tab-button" onclick="openTab(event, 'lens-light')">🎥 Lens & Light</button>
+            <button class="tab-button" onclick="openTab(event, 'cut-rhythm')">✂️ Cut & Rhythm</button>
+            <button class="tab-button" onclick="openTab(event, 'narrative')">📖 Narrative & Storytelling</button>
+            <button class="tab-button" onclick="openTab(event, 'cast-craft')">👥 Cast & Craft</button>
+            <button class="tab-button" onclick="openTab(event, 'sound-dialogue')">🎧 Sound & Dialogue</button>
+            <button class="tab-button" onclick="openTab(event, 'visual-canvas')">🌆 Visual Canvas</button>
+            <button class="tab-button" onclick="openTab(event, 'scene-flow')">🎞️ Scene Flow</button>
+            <button class="tab-button" onclick="openTab(event, 'marketing-buzz')">🚀 Marketing Buzz</button>
+            <button class="tab-button" onclick="openTab(event, 'critics-lens')">🧠 Critic's Lens</button>
+            <button class="tab-button" onclick="openTab(event, 'behind-cut')">🔍 Behind the Cut</button>
+            <button class="tab-button" onclick="openTab(event, 'directors-call')">🎯 Director's Call</button>
+            <button class="tab-button" onclick="openTab(event, 'watch-trailer')">▶️ Watch Trailer</button>
+        </div>
+
+        <div class="report-content">
+            
+            <!-- Trailer Synopsis -->
+            <div id="synopsis" class="tab-content active">
+                <h2>Executive Summary</h2>
+                
+                <div class="analysis-section">
+                    <p>This trailer for <strong>"O' Romeo,"</strong> directed by <strong>Vishal Bhardwaj</strong> and starring <strong>Shahid Kapoor</strong>, is an ambitious, visually striking, and audibly intense first look. It successfully establishes a gritty, action-packed world with a strong dark romantic undercurrent. Shahid Kapoor is presented in a raw, powerful avatar, promising a performance akin to his earlier successful collaborations with Bhardwaj. The supporting cast adds weight, particularly Nana Patekar, and the female leads offer glimpses of intrigue.</p>
+                    
+                    <p>However, the trailer suffers from significant pacing inconsistencies, a somewhat muddled narrative that lacks clear emotional stakes beyond "Romeo's rage," and a promotional strategy that currently leans too heavily on raw action without clearly defining the central conflict or protagonist's true motivations. The rapid-fire editing, while visually dynamic, also hinders clear character introductions and plot understanding for a broader audience. The title "O' Romeo" and the romantic song sequence at the end feel somewhat disconnected from the aggressive action that dominates the majority of the trailer, creating a slight tonal confusion.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Film Details</h3>
+                    <p><strong>Director:</strong> Vishal Bhardwaj (Haider, Omkara)</p>
+                    <p><strong>Producer:</strong> Sajid Nadiadwala</p>
+                    <p><strong>Lead Cast:</strong> Shahid Kapoor, Nana Patekar, Tripti Dimri, Disha Patani, Tamannaah Bhatia, Vikrant Massey, Avinash Tiwary, Farida Jalal</p>
+                    <p><strong>Release Date:</strong> 13th February 2026</p>
+                    <p><strong>Tag:</strong> Inspired by True Events</p>
+                    
+                    <div style="margin-top: 20px;">
+                        <span class="genre-tag">Action-Thriller</span>
+                        <span class="genre-tag">Dark Romance</span>
+                        <span class="genre-tag">Crime Drama</span>
+                        <span class="genre-tag">Neo-Noir</span>
+                        <span class="genre-tag">Modern Western</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Director's Cut -->
+            <div id="directors-cut" class="tab-content">
+                <h2>🎬 Director's Cut: Actionable Recommendations</h2>
+                
+                <div class="analysis-section">
+                    <h3>Critical Assessment</h3>
+                    <p>This analysis provides a holistic, brutally honest, and objective evaluation of the provided video (movie trailer). It includes actionable recommendations and a detailed breakdown.</p>
+                </div>
+                
+                <div class="action-item">
+                    <div class="action-number">1</div>
+                    <div>
+                        <strong>Refine Narrative Clarity for Next Promo:</strong> Future teasers or trailers should provide a clearer glimpse into the central conflict and Romeo's motivations. Is it revenge, love, redemption, or pure chaos? Currently, it's mostly chaos. A clear "why" will resonate more deeply.
+                    </div>
+                </div>
+                
+                <div class="action-item">
+                    <div class="action-number">2</div>
+                    <div>
+                        <strong>Strategic Pacing in Future Edits:</strong> While the quick cuts generate excitement, consider a more deliberate build-up in certain sections to allow characters and emotional beats to land. The current trailer feels like a machine gun of images, which can overwhelm.
+                    </div>
+                </div>
+                
+                <div class="action-item">
+                    <div class="action-number">3</div>
+                    <div>
+                        <strong>Balance Action with Emotional Depth:</strong> Emphasize the emotional core of the film. The ending song suggests romance, but the trailer is predominantly violence. Future promos should find a better balance to attract a wider audience, especially if romance is a key element.
+                    </div>
+                </div>
+                
+                <div class="action-item">
+                    <div class="action-number">4</div>
+                    <div>
+                        <strong>Character Introduction Optimization:</strong> While star names are shown, the roles and relationships of the supporting cast (especially the female leads) are not clear. Short, impactful character moments can solidify their presence.
+                    </div>
+                </div>
+                
+                <div class="action-item">
+                    <div class="action-number">5</div>
+                    <div>
+                        <strong>Diversify Promotional Hooks:</strong> Develop distinct promotional materials that highlight different facets of the film – one focusing on action, another on the romance/drama, and perhaps a third on the unique world-building.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Story Pulse / Hooks -->
+            <div id="story-pulse" class="tab-content">
+                <h2>🧩 Story Pulse: Hooks & Emotional Core</h2>
+                
+                <div class="analysis-section">
+                    <h3>Narrative Hook Analysis</h3>
+                    <p>The trailer presents a fragmented but intriguing narrative, centered around a violent protagonist named Romeo.</p>
+                    
+                    <h4>Story Being Told (Implied)</h4>
+                    <p>The story appears to be a dark, gritty tale of revenge, survival, and perhaps a twisted romance, set in a harsh, underworld environment. Shahid Kapoor's character, Romeo, seems to be a man of violence with a vulnerable side, navigating a world filled with adversaries. There's a strong indication of a past love or a current pursuit that drives his actions, possibly connected to the character played by Tripti Dimri. The "Inspired by True Events" tag suggests a grounded, perhaps real-life gangster saga.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Narrative Structure</h3>
+                    <p>The trailer follows a <strong>non-linear, impressionistic structure</strong>. It opens with an atmospheric introduction to the setting, moves into character reveals (Shahid Kapoor, Nana Patekar, other cast members), showcases intense action sequences, and sprinkles in hints of personal stakes and emotional depth. The "O' Romeo" song acts as a recurring motif, hinting at the romantic core. The climax of the trailer builds to an ultimate confrontation, ending with the directorial credit and release date.</p>
+                    
+                    <h4>Clarity of Plot</h4>
+                    <p>The plot is deliberately vague, focusing more on mood, character archetype, and action. While we understand Romeo is a formidable force, his specific goal or the inciting incident remains largely unclear. The multiple female leads (Disha, Tamannaah, Tripti) further complicate the romantic/emotional narrative. Nana Patekar appears to be an antagonist or a powerful figure, but his relationship with Romeo isn't explicit.</p>
+                    
+                    <h4>Engagement Factor</h4>
+                    <p>The trailer is highly engaging due to its intense visuals, powerful score, and the magnetic presence of Shahid Kapoor. The ambiguity creates curiosity, prompting viewers to wonder about the full story.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>SWOT Analysis (Narrative)</h3>
+                    <div class="swot-grid">
+                        <div class="swot-card strength">
+                            <h4>Strengths</h4>
+                            <ul>
+                                <li><strong>Intriguing Ambiguity:</strong> The mysterious plot creates curiosity and encourages speculation.</li>
+                                <li><strong>Strong Character Archetype:</strong> Romeo is established as a complex, anti-hero figure.</li>
+                                <li><strong>"Inspired by True Events" Hook:</strong> Adds a layer of realism and intrigue.</li>
+                                <li><strong>Director's Reputation:</strong> Vishal Bhardwaj's name suggests a well-crafted, intelligent narrative despite the action.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card weakness">
+                            <h4>Weaknesses</h4>
+                            <ul>
+                                <li><strong>Lack of Clear Stakes:</strong> The absence of a defined goal or primary antagonist makes it hard to emotionally invest in Romeo's journey.</li>
+                                <li><strong>Muddled Romantic Arc:</strong> The multiple female characters make the romantic angle unclear and potentially confusing.</li>
+                                <li><strong>Overemphasis on Action:</strong> Risks overshadowing any deeper narrative themes.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card opportunity">
+                            <h4>Opportunities</h4>
+                            <ul>
+                                <li><strong>Unveil Plot in Later Promos:</strong> Subsequent trailers can gradually reveal more plot details, maintaining suspense.</li>
+                                <li><strong>Character-Driven Story:</strong> The strong central character allows for a compelling, character-focused narrative.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card threat">
+                            <h4>Threats</h4>
+                            <ul>
+                                <li><strong>Audience Disengagement:</strong> Some viewers might be turned off by the lack of immediate narrative clarity, preferring a more straightforward synopsis.</li>
+                                <li><strong>Genre Misinterpretation:</strong> The heavy action focus might lead audiences to expect a pure action film, potentially disappointing those seeking Bhardwaj's typical nuanced drama.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lens & Light / Cinematography -->
+            <div id="lens-light" class="tab-content">
+                <h2>🎥 Lens & Light: Cinematography & Visual Language</h2>
+                
+                <div class="analysis-section">
+                    <p>The cinematography is a significant strength, creating a distinct, gritty, and often dark aesthetic that aligns with Vishal Bhardwaj's previous work.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Camera Angles & Shot Composition</h3>
+                    <p>There's a strong use of <strong>wide shots</strong> to establish the desolate, industrial settings (shipyard, rainy alleys), contrasting with <strong>tight close-ups</strong> on Shahid Kapoor's intense expressions and battle-worn face. The <strong>low-angle shots</strong> enhance the power and menace of the characters, especially Shahid. <strong>Overhead shots</strong>, like the one of the bullring, add a grand, almost operatic scale.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Shot Types & Camera Movement</h3>
+                    <p>A mix of <strong>static, handheld, and dynamic tracking shots</strong>. The handheld work during action sequences adds urgency and rawness. <strong>Slow-motion</strong> is used effectively for impact, particularly during violent acts. The camera often feels intrusive, pulling the viewer directly into the action.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Lighting</h3>
+                    <p>Predominantly <strong>low-key lighting</strong>, creating deep shadows and high contrast, enhancing the dark and dangerous atmosphere. <strong>Neon lights and practical sources</strong> (lights on the ship, car headlights in the rain) are used to carve out subjects from the darkness, often with a moody, noir-like effect. The use of <strong>red hues</strong> during intense moments (0:18, 1:05) signifies danger, passion, or blood. Day shots are often bright and slightly desaturated, conveying a sense of harsh reality.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Color Grading</h3>
+                    <p>A <strong>desaturated, earthy palette</strong> dominates the action sequences, primarily dark blues, greens, and browns, with splashes of red for blood or danger. The brighter, warmer tones are reserved for more relaxed or romantic scenes, creating a visual contrast that highlights the duality of Romeo's world. The initial production logos are vibrant red, immediately setting an aggressive tone.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Overall Visual Aesthetic</h3>
+                    <p>The film leans into a <strong>neo-noir, almost Western-inspired aesthetic</strong>, especially with Shahid Kapoor's cowboy hat. The locations feel lived-in and real, contributing to the film's grounded yet stylized violence. The blend of realism and hyper-stylization is visually engaging.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>SWOT Analysis (Cinematography)</h3>
+                    <div class="swot-grid">
+                        <div class="swot-card strength">
+                            <h4>Strengths</h4>
+                            <ul>
+                                <li><strong>Visually Striking:</strong> Strong use of light, shadow, and color creates a memorable aesthetic.</li>
+                                <li><strong>Mood & Atmosphere:</strong> Effectively builds a dark, gritty, and intense world.</li>
+                                <li><strong>Dynamic Action:</strong> Camera work enhances the impact and immediacy of violence.</li>
+                                <li><strong>Director's Signature:</strong> Reflects Vishal Bhardwaj's unique visual style.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card weakness">
+                            <h4>Weaknesses</h4>
+                            <ul>
+                                <li><strong>Repetitive Visual Cues:</strong> The frequent use of red smoke/dust for title cards, while impactful, becomes slightly predictable by the end.</li>
+                                <li><strong>Overwhelm in Fast Cuts:</strong> Some quick cuts might obscure important visual details or facial expressions for first-time viewers.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card opportunity">
+                            <h4>Opportunities</h4>
+                            <ul>
+                                <li><strong>Distinct Brand Identity:</strong> The unique visual language can be a strong selling point for the film.</li>
+                                <li><strong>International Appeal:</strong> The neo-noir/Western elements can attract a global audience.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card threat">
+                            <h4>Threats</h4>
+                            <ul>
+                                <li><strong>Visual Fatigue:</strong> If not varied enough in the full film, the consistent dark and gritty look might become monotonous for some.</li>
+                                <li><strong>Lack of Emotional Brightness:</strong> The overwhelming darkness might overshadow moments of hope or lighter emotions, if they exist in the film.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cut & Rhythm / Pacing & Editing -->
+            <div id="cut-rhythm" class="tab-content">
+                <h2>✂️ Cut & Rhythm: Pacing & Editing</h2>
+                
+                <div class="analysis-section">
+                    <p>The trailer's pacing is generally <strong>very fast and aggressive</strong>, primarily driven by rapid cuts, especially during the action sequences.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Rhythm and Flow</h3>
+                    <p>The trailer starts with a slow, eerie build-up, establishing the setting and main character's initial calm. It quickly shifts into a high-octane, frenetic rhythm as action and character introductions accelerate. The editing style is punchy, with quick cuts that emphasize impact and movement, often syncing with the pulsating background score.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Editing Techniques</h3>
+                    <ul>
+                        <li><strong>Montage:</strong> Frequent use of montages for action sequences (0:35-0:38, 1:07-1:09) and character introductions (0:22-0:27, 0:44-0:59) creates a sense of broad scope and intensity.</li>
+                        <li><strong>Hard Cuts:</strong> Predominantly hard cuts, contributing to the abrupt and impactful transitions between scenes.</li>
+                        <li><strong>Sound-Synced Editing:</strong> Many cuts are precisely synced with musical beats or sound effects, enhancing the adrenaline rush.</li>
+                        <li><strong>Visual Motifs:</strong> The "Romeo" title, often shattered or fragmented, is a recurring visual motif during transitions, reinforcing the central character.</li>
+                    </ul>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Contribution to Mood</h3>
+                    <p>The fast pacing effectively creates a sense of urgency, danger, and relentless action. It propels the narrative forward, even if the narrative itself isn't fully clear. The sudden shifts from violence to brief moments of calm (like Shahid in the bathtub or the romantic song) create an unsettling contrast, hinting at the character's internal world.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>SWOT Analysis (Pacing & Editing)</h3>
+                    <div class="swot-grid">
+                        <div class="swot-card strength">
+                            <h4>Strengths</h4>
+                            <ul>
+                                <li><strong>High Energy:</strong> Maintains a high level of excitement and tension throughout.</li>
+                                <li><strong>Impactful Action:</strong> Rapid cuts make fight sequences feel more brutal and immediate.</li>
+                                <li><strong>Modern Aesthetic:</strong> Appeals to contemporary audiences accustomed to fast-paced content.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card weakness">
+                            <h4>Weaknesses</h4>
+                            <ul>
+                                <li><strong>Information Overload:</strong> The sheer volume of quick cuts and diverse scenes can make it hard to grasp the plot or character relationships.</li>
+                                <li><strong>Lack of Breathing Room:</strong> Very few moments allow the viewer to absorb information or feel character emotions deeply.</li>
+                                <li><strong>Tonal Jarring:</strong> The abrupt shifts between extreme violence and softer emotional moments, while potentially intentional, can feel jarring without proper narrative context.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card opportunity">
+                            <h4>Opportunities</h4>
+                            <ul>
+                                <li><strong>Target Young Audiences:</strong> The energetic editing style is highly engaging for younger, action-oriented demographics.</li>
+                                <li><strong>Build Anticipation:</strong> The fast pace successfully builds excitement for the film's release.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card threat">
+                            <h4>Threats</h4>
+                            <ul>
+                                <li><strong>Alienate Older Audiences:</strong> Some viewers might find the pace too frantic and difficult to follow.</li>
+                                <li><strong>Diminished Emotional Resonance:</strong> Important character moments or plot points might be lost in the quick cuts, impacting the film's overall emotional depth.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Narrative & Storytelling -->
+            <div id="narrative" class="tab-content">
+                <h2>📖 Narrative & Storytelling</h2>
+                
+                <div class="analysis-section">
+                    <p>The trailer presents a fragmented but intriguing narrative, centered around a violent protagonist named Romeo.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Story Being Told (Implied)</h3>
+                    <p>The story appears to be a <strong>dark, gritty tale of revenge, survival, and perhaps a twisted romance</strong>, set in a harsh, underworld environment. Shahid Kapoor's character, Romeo, seems to be a man of violence with a vulnerable side, navigating a world filled with adversaries. There's a strong indication of a past love or a current pursuit that drives his actions, possibly connected to the character played by Tripti Dimri. The <strong>"Inspired by True Events"</strong> tag suggests a grounded, perhaps real-life gangster saga.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Narrative Structure</h3>
+                    <p>The trailer follows a <strong>non-linear, impressionistic structure</strong>:</p>
+                    <ul>
+                        <li>Opens with an atmospheric introduction to the setting</li>
+                        <li>Moves into character reveals (Shahid Kapoor, Nana Patekar, other cast members)</li>
+                        <li>Showcases intense action sequences</li>
+                        <li>Sprinkles in hints of personal stakes and emotional depth</li>
+                        <li>The "O' Romeo" song acts as a recurring motif, hinting at the romantic core</li>
+                        <li>The climax builds to an ultimate confrontation, ending with the directorial credit and release date</li>
+                    </ul>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Clarity of Plot</h3>
+                    <p>The plot is <strong>deliberately vague</strong>, focusing more on mood, character archetype, and action. While we understand Romeo is a formidable force, his specific goal or the inciting incident remains largely unclear. The multiple female leads (Disha, Tamannaah, Tripti) further complicate the romantic/emotional narrative. Nana Patekar appears to be an antagonist or a powerful figure, but his relationship with Romeo isn't explicit.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Engagement Factor</h3>
+                    <p>The trailer is <strong>highly engaging</strong> due to its intense visuals, powerful score, and the magnetic presence of Shahid Kapoor. The ambiguity creates curiosity, prompting viewers to wonder about the full story.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>SWOT Analysis (Narrative)</h3>
+                    <div class="swot-grid">
+                        <div class="swot-card strength">
+                            <h4>Strengths</h4>
+                            <ul>
+                                <li><strong>Intriguing Ambiguity:</strong> The mysterious plot creates curiosity and encourages speculation.</li>
+                                <li><strong>Strong Character Archetype:</strong> Romeo is established as a complex, anti-hero figure.</li>
+                                <li><strong>"Inspired by True Events" Hook:</strong> Adds a layer of realism and intrigue.</li>
+                                <li><strong>Director's Reputation:</strong> Vishal Bhardwaj's name suggests a well-crafted, intelligent narrative despite the action.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card weakness">
+                            <h4>Weaknesses</h4>
+                            <ul>
+                                <li><strong>Lack of Clear Stakes:</strong> The absence of a defined goal or primary antagonist makes it hard to emotionally invest in Romeo's journey.</li>
+                                <li><strong>Muddled Romantic Arc:</strong> The multiple female characters make the romantic angle unclear and potentially confusing.</li>
+                                <li><strong>Overemphasis on Action:</strong> Risks overshadowing any deeper narrative themes.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card opportunity">
+                            <h4>Opportunities</h4>
+                            <ul>
+                                <li><strong>Unveil Plot in Later Promos:</strong> Subsequent trailers can gradually reveal more plot details, maintaining suspense.</li>
+                                <li><strong>Character-Driven Story:</strong> The strong central character allows for a compelling, character-focused narrative.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card threat">
+                            <h4>Threats</h4>
+                            <ul>
+                                <li><strong>Audience Disengagement:</strong> Some viewers might be turned off by the lack of immediate narrative clarity.</li>
+                                <li><strong>Genre Misinterpretation:</strong> The heavy action focus might lead audiences to expect a pure action film.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cast & Craft / Character & Performance -->
+            <div id="cast-craft" class="tab-content">
+                <h2>👥 Cast & Craft: Characterization & Performance</h2>
+                
+                <div class="analysis-section">
+                    <p>The trailer strongly establishes Shahid Kapoor's character, while others are introduced with quick, impactful glimpses.</p>
+                </div>
+
+                <div class="cast-grid">
+                    <div class="character-card">
+                        <h4>Shahid Kapoor (Romeo)</h4>
+                        <p><strong>Characterization:</strong> Introduced as a gruff, heavily tattooed, and violent man with a surprising capacity for playfulness (carrom, bathtub scene) and deep emotion (final song sequence). He's a lone wolf, seemingly operating outside conventional law, embodying a modern-day rogue with a cowboy hat and weapon. The name "Romeo" juxtaposed with his brutal actions suggests a tragic or complex romantic history.</p>
+                        <p><strong>Expressions:</strong> Displays a wide range: brooding intensity, cold fury during fights, a playful smirk, hints of vulnerability and longing. His eyes convey a troubled past and fierce determination.</p>
+                        <div class="dialogue-box">
+                            <span class="speaker">Dialogue Delivery:</span>
+                            "Kaun shandy laga raha hai, bhenchod!" (0:15-0:17) - Guttural, aggressive, and perfectly embodies his character's raw edge. His laugh during the carrom scene is loud and uninhibited, showing a different facet.
+                        </div>
+                        <p><strong>Performance Quality:</strong> Looks convincing and powerful in the action sequences. His expressions suggest a nuanced performance, hinting at the internal conflict of his character. This is a return to his "Kabir Singh" or "Haider" intensity, which is a known strength.</p>
+                    </div>
+
+                    <div class="character-card">
+                        <h4>Nana Patekar</h4>
+                        <p><strong>Characterization:</strong> Appears as a calm, collected, and likely powerful figure. His dialogue suggests a detached, perhaps sinister, observation of violence or a situation unfolding. He embodies an older, established power.</p>
+                        <p><strong>Expressions:</strong> Calm, observant, with a hint of menace.</p>
+                        <div class="dialogue-box">
+                            <span class="speaker">Dialogue:</span>
+                            "Chak dakk karne laga." (My heart began to beat fast.) - Measured, almost poetic, but with a subtle sinister edge.
+                        </div>
+                        <p><strong>Performance Quality:</strong> His brief appearance carries immense gravitas and experience, immediately establishing him as a significant presence.</p>
+                    </div>
+
+                    <div class="character-card">
+                        <h4>Disha Patani (0:44)</h4>
+                        <p><strong>Characterization:</strong> Portrayed as seductive and mysterious, holding a cassette tape. She exudes confidence and allure.</p>
+                        <p><strong>Expressions:</strong> A subtle, knowing smirk and intense eye contact, hinting at her enigmatic nature.</p>
+                        <p><strong>Performance Quality:</strong> Visually impactful in her brief shot, effectively conveying her character's persona.</p>
+                    </div>
+
+                    <div class="character-card">
+                        <h4>Vikrant Massey (0:46)</h4>
+                        <p><strong>Characterization:</strong> Shown first smiling innocently, then with a bandaged nose and a bruised, intense look. This rapid shift suggests a character who undergoes significant hardship or has a dual nature. He might be an ally or a key figure in Romeo's past.</p>
+                        <p><strong>Expressions:</strong> Ranges from cheerful to intensely serious and somewhat haunted.</p>
+                        <p><strong>Performance Quality:</strong> His facial transformation in quick succession is effective, indicating potential depth.</p>
+                    </div>
+
+                    <div class="character-card">
+                        <h4>Tamannaah Bhatia (0:49)</h4>
+                        <p><strong>Characterization:</strong> Appears artistic and contemplative, painting a vibrant mural, then turning with a gentle, curious gaze. This character seems to represent a softer, perhaps more innocent, world.</p>
+                        <p><strong>Expressions:</strong> Focused while painting, then a soft, inquisitive look at the camera.</p>
+                        <p><strong>Performance Quality:</strong> Her brief appearance is graceful and visually appealing, offering a serene contrast to the trailer's violence. (Confirmed at 0:49-0:51, not Tripti Dimri).</p>
+                    </div>
+
+                    <div class="character-card">
+                        <h4>Avinash Tiwary (0:52)</h4>
+                        <p><strong>Characterization:</strong> Portrayed as a muscular, aggressive fighter in a bullring, suggesting a raw, primal force, possibly an antagonist or a rival. His look is intense and challenging.</p>
+                        <p><strong>Expressions:</strong> Fierce, determined, and confrontational.</p>
+                        <p><strong>Performance Quality:</strong> His physical presence and aggressive stance immediately convey his character's power and potential threat.</p>
+                    </div>
+
+                    <div class="character-card">
+                        <h4>Farida Jalal (0:56)</h4>
+                        <p><strong>Characterization:</strong> Appears as an elderly, wise, and seemingly concerned woman. Her dialogue about Romeo dying if a lover suffers suggests a deeper understanding of Romeo's emotional turmoil and connection to a past love.</p>
+                        <p><strong>Expressions:</strong> Empathetic, concerned, and slightly resigned.</p>
+                        <div class="dialogue-box">
+                            <span class="speaker">Dialogue:</span>
+                            "Ishq mein aashiq tar jaye, toh Romeo mar jaaye? Chutiya!" (If a lover longs in love, then Romeo should die? Idiot!) - Calm, thoughtful, yet impactful, followed by a sharp, dismissive insult.
+                        </div>
+                        <p><strong>Performance Quality:</strong> Her brief scene adds a layer of emotional weight and traditional wisdom to the narrative.</p>
+                    </div>
+
+                    <div class="character-card">
+                        <h4>Tripti Dimri (1:16)</h4>
+                        <p><strong>Characterization:</strong> Appears melancholic and ethereal, interacting with fish in an aquarium, then looking away with a wistful expression. She seems to be the embodiment of Romeo's emotional vulnerability or lost love.</p>
+                        <p><strong>Expressions:</strong> Sad, thoughtful, and expressive, hinting at a deep internal struggle or longing.</p>
+                        <p><strong>Performance Quality:</strong> Her presence is subtly powerful, conveying a sense of heartbreak and beauty. (Confirmed at 1:16-1:21).</p>
+                    </div>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>SWOT Analysis (Character & Performance)</h3>
+                    <div class="swot-grid">
+                        <div class="swot-card strength">
+                            <h4>Strengths</h4>
+                            <ul>
+                                <li><strong>Strong Lead Performance:</strong> Shahid Kapoor is compelling and convincing in his tough-guy role.</li>
+                                <li><strong>Impactful Supporting Cast:</strong> Nana Patekar and Farida Jalal deliver significant gravitas in their short appearances.</li>
+                                <li><strong>Intriguing Female Leads:</strong> Disha, Tamannaah, and Tripti each bring a distinct energy and visual appeal.</li>
+                                <li><strong>Director's Reputation for Character:</strong> Bhardwaj's history suggests strong character development in the full film.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card weakness">
+                            <h4>Weaknesses</h4>
+                            <ul>
+                                <li><strong>Limited Character Depth:</strong> Due to rapid cuts, most supporting characters are archetypes rather than fully fleshed out individuals in the trailer.</li>
+                                <li><strong>Muddled Relationships:</strong> The connections between Romeo and the multiple female leads are unclear, potentially confusing the audience.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card opportunity">
+                            <h4>Opportunities</h4>
+                            <ul>
+                                <li><strong>Deep Dive Promos:</strong> Future character-focused promos could explore the relationships and individual arcs more deeply.</li>
+                                <li><strong>Showcase Versatility:</strong> The diverse cast offers opportunities to highlight different acting strengths.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card threat">
+                            <h4>Threats</h4>
+                            <ul>
+                                <li><strong>Underutilization of Talent:</strong> If the full film doesn't capitalize on the strong supporting cast, it could be a missed opportunity.</li>
+                                <li><strong>Audience Confusion:</strong> Too many unresolved character threads might lead to disinterest.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sound & Dialogue -->
+            <div id="sound-dialogue" class="tab-content">
+                <h2>🎧 Sound & Dialogue</h2>
+                
+                <div class="analysis-section">
+                    <p>The audio elements are meticulously crafted to enhance the trailer's mood and impact.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Background Score and Audio</h3>
+                    <h4>Music</h4>
+                    <p>The score is dynamic and pervasive. It begins with an <strong>eerie, suspenseful tone</strong> (0:04-0:10), transitions into a <strong>hard-hitting, aggressive rock-electronic sound</strong> during action sequences (0:17-0:27, 0:35-0:38), and then dramatically shifts to a <strong>haunting, melancholic melody with soulful male vocals</strong> during the emotional segments (1:17-1:29). The recurring "O' Romeo" chant is a powerful sonic motif. The use of a <strong>Western-style harmonica</strong> (0:07) adds a unique flavour.</p>
+                    
+                    <h4>Sound Effects</h4>
+                    <p>Crisp and impactful. Gunshots, explosions, and fight choreography sounds are visceral and realistic, contributing to the brutality of the action. The distinct sound of rain (0:18, 0:41) adds to the moody atmosphere. The silence before certain impactful moments (e.g., before the "Bhenchod" dialogue) is used effectively to build tension.</p>
+                    
+                    <h4>Sound Design</h4>
+                    <p>Layered and immersive, creating a rich auditory experience. The transition from industrial ambient sounds to pulsating music is smooth yet jarring, reflecting the film's contrasting themes.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Complete Dialogue Breakdown</h3>
+                    
+                    <div class="dialogue-box">
+                        <span class="speaker">0:05 - Man's voice (off-screen, echoing):</span>
+                        "Chotu!" (Shorty!) - Calling out, slightly impatient but also authoritative. Clear, sets up an immediate presence.
+                    </div>
+                    
+                    <div class="dialogue-box">
+                        <span class="speaker">0:10 - Man's voice (off-screen, echoing):</span>
+                        "Chotu!" (Shorty!) - More urgent, demanding attention. Higher pitch, conveys impatience.
+                    </div>
+                    
+                    <div class="dialogue-box">
+                        <span class="speaker">0:15-0:17 - Shahid Kapoor (as Romeo), aggressive:</span>
+                        "Kaun shandy laga raha hai, bhenchod!" (Who's fooling us, sisterf*cker!) - Extremely aggressive, raw, and confrontational. The word "bhenchod" is delivered with full force, indicating deep anger and disregard. Powerful, establishes Romeo's violent and uncouth nature effectively.
+                    </div>
+                    
+                    <div class="dialogue-box">
+                        <span class="speaker">0:19 - Male voice, chanting:</span>
+                        "Romeo!" - Chanting, almost reverential, yet ominous. Distinct, reinforces the central character's name as a legendary/feared figure.
+                    </div>
+                    
+                    <div class="dialogue-box">
+                        <span class="speaker">0:22-0:23 - Shahid Kapoor (as Romeo), playful:</span>
+                        "Bhai, bhai, bhai, bhai!" (Brother, brother, brother, brother!) - Exclamatory, light-hearted, surprised, almost like a friendly banter. Sharp contrast to the earlier aggression, showing a different side of the character.
+                    </div>
+                    
+                    <div class="dialogue-box">
+                        <span class="speaker">0:28 - Man's voice (off-screen, perhaps Nana Patekar), calm, serious:</span>
+                        "Romeo marega?" (Will Romeo die?) - Calm, rhetorical, with a subtle undertone of challenge or contemplation. Clear, poses a central question about the protagonist's fate.
+                    </div>
+                    
+                    <div class="dialogue-box">
+                        <span class="speaker">0:34 - Shahid Kapoor (as Romeo), boastful, challenging:</span>
+                        "Hai koi aur jawani?" (Is there any other youth/challenger?) - Confident, taunting, showing his dominance. Clear, projects arrogance and strength.
+                    </div>
+                    
+                    <div class="dialogue-box">
+                        <span class="speaker">0:39-0:41 - Nana Patekar (calm, contemplative):</span>
+                        "Chak dakk karne laga." (My heart began to beat fast.) - Measured, almost poetic, but with a subtle sinister edge. Nana Patekar's signature delivery, commanding attention and gravitas.
+                    </div>
+                    
+                    <div class="dialogue-box">
+                        <span class="speaker">0:41-0:42 - Male voice, chanting:</span>
+                        "O Romeo!" - Similar to 0:19, reinforcing the character's name. Adds to the mythic quality of Romeo.
+                    </div>
+                    
+                    <div class="dialogue-box">
+                        <span class="speaker">0:56-1:01 - Farida Jalal (wise, poignant):</span>
+                        "Ishq mein aashiq tar jaye, toh Romeo mar jaaye? Chutiya!" (If a lover longs in love, then Romeo should die? Idiot!) - Calm, with a touch of exasperation and profound wisdom, followed by a sudden, sharp, and dismissive insult. Excellent delivery, highlighting the contrast between the ideal of love and the harsh reality of Romeo's world, revealing her deep understanding of him.
+                    </div>
+                    
+                    <div class="dialogue-box">
+                        <span class="speaker">1:17-1:29 - Male singer (singing, soulful):</span>
+                        "Hum toh tere hi liye the... tere hi liye toh." (I was only for you... only for you.) - Melancholic, longing, and full of sorrow. Emotional and beautiful, providing a strong romantic counterpoint to the violence.
+                    </div>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>SWOT Analysis (Sound & Dialogue)</h3>
+                    <div class="swot-grid">
+                        <div class="swot-card strength">
+                            <h4>Strengths</h4>
+                            <ul>
+                                <li><strong>Exceptional Score:</strong> The music is a powerful tool, driving emotion and energy.</li>
+                                <li><strong>Impactful Sound Design:</strong> Realistic and immersive sound effects enhance action.</li>
+                                <li><strong>Strong Dialogue Delivery:</strong> Key dialogues are delivered with conviction and emotional weight.</li>
+                                <li><strong>Effective Tonal Shifts:</strong> Music and sound design successfully navigate between aggression and melancholy.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card weakness">
+                            <h4>Weaknesses</h4>
+                            <ul>
+                                <li><strong>Limited Dialogue:</strong> The trailer relies more on visuals and music than dialogue, leaving some narrative gaps.</li>
+                                <li><strong>Repetitive Chants:</strong> While effective, the "Romeo" chant can become slightly monotonous if overused.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card opportunity">
+                            <h4>Opportunities</h4>
+                            <ul>
+                                <li><strong>Musical Hook:</strong> The theme song or recurring chants could become a memorable element for promotions.</li>
+                                <li><strong>Subtle Storytelling through Sound:</strong> The score and sound effects can continue to convey narrative nuances.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card threat">
+                            <h4>Threats</h4>
+                            <ul>
+                                <li><strong>Overwhelm:</strong> The intensity of the score and sound effects might be too much for some viewers.</li>
+                                <li><strong>Dialogue Clarity Issues:</strong> In a loud trailer, some nuanced dialogue might be missed.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visual Canvas / Setting & World-Building -->
+            <div id="visual-canvas" class="tab-content">
+                <h2>🌆 Visual Canvas: Setting & World-Building</h2>
+                
+                <div class="analysis-section">
+                    <p>The trailer showcases a rich and diverse set of environments, contributing significantly to the film's atmosphere and implied narrative.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>The Gritty Underworld</h3>
+                    <p>The predominant setting is an urban, industrial underworld.</p>
+                    
+                    <h4>Shipyard/Docks (0:04, 0:09, 0:13, 0:26)</h4>
+                    <p>Dark, desolate, filled with old ships and machinery. This setting immediately establishes a raw, dangerous, and isolated world, perfect for clandestine activities and rough characters. The string lights add a deceptive, almost festive touch to an otherwise grim place, hinting at a community living within this harsh reality.</p>
+                    
+                    <h4>Rainy Alleys/Warehouses (0:18, 0:21, 0:41, 1:04)</h4>
+                    <p>Dark, wet, and claustrophobic. The rain enhances the noir aesthetic, symbolizing cleansing, sorrow, or impending doom. These are spaces of violence and pursuit, contributing to the film's relentless action.</p>
+                    
+                    <h4>Interiors (0:06, 0:08, 0:11)</h4>
+                    <p>Dark, cluttered, and slightly bohemian, with elements like a gun, a painting, and a guitar. These intimate settings offer glimpses into Romeo's private life, suggesting a character who lives close to danger but also possesses an artistic or introspective side.</p>
+                    
+                    <h4>Cinema Hall (0:35)</h4>
+                    <p>A surprising location for a fight scene, adding a layer of surrealism or irony, as violence erupts where entertainment should be.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Contrasting Settings</h3>
+                    
+                    <h4>Open Deck of a Ship (0:29, 0:31, 0:33)</h4>
+                    <p>Sunny, airy, and relatively relaxed. Here, Romeo is seen in a bathtub, playing carrom, and laughing. This stark contrast from the dark underworld showcases his duality – a man capable of violence but also seeking moments of peace or pleasure. The bright, slightly desaturated look of these scenes adds to their realism.</p>
+                    
+                    <h4>European/Spanish City (0:48)</h4>
+                    <p>A picturesque town with white buildings and a grand bridge, bathed in bright sunlight. This setting represents a world outside the grim reality, perhaps a place of dreams, escape, or a past life for one of the characters (Tamannaah Bhatia is shown painting here).</p>
+                    
+                    <h4>Bullring (0:51)</h4>
+                    <p>An ancient arena, symbolizing conflict, spectacle, and a ritualistic form of violence. This setting is visually grand and culturally specific, hinting at themes of combat, honor, or perhaps a struggle against an inevitable fate. Avinash Tiwary is featured here, emphasizing a gladiatorial aspect.</p>
+                    
+                    <h4>Humble Home (0:56)</h4>
+                    <p>A simple, cozy domestic setting where Farida Jalal delivers her dialogue. This location grounds the narrative in familial or community wisdom, providing an emotional anchor amidst the chaos.</p>
+                    
+                    <h4>Aquarium/Indoors (1:16)</h4>
+                    <p>Dark, intimate, with warm lighting, featuring Tripti Dimri. This setting is soft and melancholic, suggesting a space of reflection, longing, or hidden emotions, perhaps Romeo's inner sanctuary or a poignant memory.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>World-Building Summary</h3>
+                    <p>The variety of settings creates a rich and diverse world for "O' Romeo." It suggests a story that moves between the grimy reality of the criminal underworld and moments of emotional depth, potential romance, and perhaps even international scope. The contrast between light and dark, open spaces and confined ones, highlights the multifaceted nature of the characters and their struggles. The film appears to be a <strong>transnational tale</strong>, given the European setting.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>SWOT Analysis (Setting & World-Building)</h3>
+                    <div class="swot-grid">
+                        <div class="swot-card strength">
+                            <h4>Strengths</h4>
+                            <ul>
+                                <li><strong>Visually Rich:</strong> Diverse and captivating locations.</li>
+                                <li><strong>Atmospheric:</strong> Each setting effectively contributes to the mood and tone.</li>
+                                <li><strong>Thematic Depth:</strong> Contrasting settings hint at duality, internal conflict, and the expansive nature of the story.</li>
+                                <li><strong>Authenticity:</strong> The gritty industrial settings feel real and lived-in.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card weakness">
+                            <h4>Weaknesses</h4>
+                            <ul>
+                                <li><strong>Potential Disconnection:</strong> The stark contrast between settings (e.g., shipyard vs. European city) might feel disconnected without clear narrative transitions in the full film.</li>
+                                <li><strong>Underutilized Settings:</strong> Some visually interesting settings (like the bullring) are glimpsed too briefly to convey their full significance.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card opportunity">
+                            <h4>Opportunities</h4>
+                            <ul>
+                                <li><strong>Unique Selling Proposition:</strong> The varied and well-realized world can be a major draw for audiences.</li>
+                                <li><strong>Global Appeal:</strong> The international settings broaden the film's potential reach.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card threat">
+                            <h4>Threats</h4>
+                            <ul>
+                                <li><strong>Pacing Issues:</strong> Too many rapid shifts in setting could dilute the impact of each location if not handled carefully in the main film.</li>
+                                <li><strong>Overwhelm:</strong> The sheer variety might make it difficult for viewers to fully grasp the central geographical/cultural context.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scene Flow / Segment Breakdown -->
+            <div id="scene-flow" class="tab-content">
+                <h2>🎞️ Scene Flow: Segment-by-Segment Breakdown</h2>
+                
+                <div class="analysis-section">
+                    <p>This breakdown addresses 15-20 second chunks, character names, working/not working aspects, and dialogue corrections.</p>
+                </div>
+
+                <div class="segment-card">
+                    <span class="segment-time">0:00-0:04</span>
+                    <h4>The Ominous Opening – Production & Foreboding Intro</h4>
+                    <p><strong>Details:</strong> Starts with Nadiadwala Grandson Entertainment and VB Films logos, set against a dark red, smoky, fiery background, accompanied by a sudden, intense sound.</p>
+                    <p><strong>✅ Working:</strong> The aggressive logos and sound design immediately establish a dark, high-stakes tone, preparing the audience for an action film. The red color is striking.</p>
+                    <p><strong>❌ Not Working:</strong> Nothing significantly. It's a standard, albeit strong, opening.</p>
+                    <p><strong>Recommendations:</strong> N/A.</p>
+                </div>
+
+                <div class="segment-card">
+                    <span class="segment-time">0:04-0:17</span>
+                    <h4>"Chotu" & The Shipyard Enigma – The Call & The Cowboy</h4>
+                    <p><strong>Details:</strong> Opens with an aerial shot of a dimly lit shipyard at night, eerie music, and an off-screen voice calling "Chotu!" Repeated close-ups of a gun, a painting of a snake-wielding man, and a cowboy hat, hinting at danger. Then, a man (Shahid Kapoor) in a cowboy hat and sleeveless top emerges onto the ship's deck. He's then heard aggressively shouting.</p>
+                    <p><strong>✅ Working:</strong> Excellent world-building with the dark shipyard. The slow reveal of the gun, painting, and cowboy hat builds suspense. Shahid Kapoor's entry is impactful, establishing his tough, mysterious persona. The first dialogue is raw.</p>
+                    <p><strong>❌ Not Working:</strong> The repeated "Chotu!" feels slightly repetitive.</p>
+                    <div class="dialogue-box">
+                        <span class="speaker">Dialogue:</span>
+                        "Chotu!" (0:05), "Chotu!" (0:10), "Kaun shandy laga raha hai, bhenchod!" (Who's fooling us, sisterf*cker!) (0:15-0:17). The delivery is aggressive and powerful, showing his short temper and readiness for confrontation.
+                    </div>
+                </div>
+
+                <div class="segment-card">
+                    <span class="segment-time">0:17-0:27</span>
+                    <h4>"Romeo" Revealed & The Rain of Fury – Romeo's First Glimpse</h4>
+                    <p><strong>Details:</strong> The title "ROMEO" appears, filled with quick cuts of a man (Shahid Kapoor) in various gritty, rain-soaked action scenes, including a silhouette with a rifle. The music intensifies, chanting "Romeo!". Shahid Kapoor, with tattoos and a cowboy hat, is introduced with his name onscreen, looking intense and formidable.</p>
+                    <p><strong>✅ Working:</strong> The title reveal is dynamic and visually striking. The quick cuts of action convey relentless violence. Shahid Kapoor's character intro is strong, showcasing his physical presence and tattoos. The "Romeo" chant reinforces his name.</p>
+                    <p><strong>❌ Not Working:</strong> The shots inside the "ROMEO" letters are so quick they are hard to decipher properly, though they contribute to the frenetic energy.</p>
+                    <div class="dialogue-box">
+                        <span class="speaker">Dialogue:</span>
+                        Chanting "Romeo!" (0:19), "Bhai, bhai, bhai, bhai!" (Brother, brother, brother, brother!) (0:22). Shahid Kapoor's delivery is playful, showing a surprising shift.
+                    </div>
+                </div>
+
+                <div class="segment-card">
+                    <span class="segment-time">0:27-0:35</span>
+                    <h4>The Duality of Romeo – Play & Peril</h4>
+                    <p><strong>Details:</strong> Opens with Shahid Kapoor sleeping, shirtless, revealing extensive tattoos. A voice asks, "Romeo marega?" He's then seen relaxing in a bathtub on a sunny ship deck, then playing carrom with friends, laughing loudly, and challenging others.</p>
+                    <p><strong>✅ Working:</strong> This segment effectively showcases Romeo's duality – a dangerous man capable of relaxation and joviality. The contrast in settings and moods is compelling. Shahid's laugh is infectious.</p>
+                    <p><strong>❌ Not Working:</strong> The abrupt transition from sleeping to the bathtub, then carrom, could be slightly smoother to enhance character journey.</p>
+                    <div class="dialogue-box">
+                        <span class="speaker">Dialogue:</span>
+                        "Romeo marega?" (Will Romeo die?) (0:28) - This is a direct challenge to his mortality. "Hai koi aur jawani?" (Is there any other youth/challenger?) (0:34) - delivered boastfully.
+                    </div>
+                </div>
+
+                <div class="segment-card">
+                    <span class="segment-time">0:35-0:43</span>
+                    <h4>Nana Patekar & The Bloody Showdown – Antagonist & Carnage</h4>
+                    <p><strong>Details:</strong> A group of bald men with swords charge in a cinema hall. Shahid Kapoor, covered in blood, fights brutally. Nana Patekar appears, looking calm but menacing, speaking. More rainy, intense fighting, including a close-up of blood spatter. The "O Romeo" chant returns.</p>
+                    <p><strong>✅ Working:</strong> The action is visceral and shocking. Nana Patekar's entry is powerful, his calm demeanor contrasting with the violence. The blood effects are realistic.</p>
+                    <p><strong>❌ Not Working:</strong> The fight choreography, while brutal, feels a bit generic in these quick cuts.</p>
+                    <div class="dialogue-box">
+                        <span class="speaker">Dialogue:</span>
+                        Nana Patekar: "Chak dakk karne laga." (My heart began to beat fast.) (0:39-0:41) - delivered with an unnerving calm. Chanting "O Romeo!" (0:41-0:42).
+                    </div>
+                </div>
+
+                <div class="segment-card">
+                    <span class="segment-time">0:43-0:55</span>
+                    <h4>Heroines & A New Challenger – Diverse Faces & Bullring Blaze</h4>
+                    <p><strong>Details:</strong> Disha Patani is introduced, holding a cassette, looking seductive. Vikrant Massey appears, first smiling, then bruised. Tamannaah Bhatia is shown painting in a picturesque European town, then turns to the camera. An aerial shot of a bullring, then Avinash Tiwary, shirtless and muscular, in the bullring.</p>
+                    <p><strong>✅ Working:</strong> The introductions of Disha, Vikrant, and Tamannaah add intrigue and expand the character landscape. The visual shift to the European setting and bullring is stunning. Avinash Tiwary's powerful entrance hints at a formidable new challenge.</p>
+                    <p><strong>❌ Not Working:</strong> The rapid-fire character intros don't give enough time to understand their relationship to Romeo or the plot. Tamannaah Bhatia's peaceful scene feels somewhat disconnected from the overall intensity.</p>
+                    <p><strong>Character Name Correction:</strong> Tamannaah Bhatia (0:49-0:51), not Tripti Dimri.</p>
+                    <p><strong>Recommendations:</strong> Consider holding Tamannaah's reveal for a more serene or romantic-focused promo, or giving her a more direct visual connection to the core narrative here.</p>
+                </div>
+
+                <div class="segment-card">
+                    <span class="segment-time">0:55-1:04</span>
+                    <h4>Farida Jalal's Wisdom & Romeo's Rage – Profound Truth & Dual Pistols</h4>
+                    <p><strong>Details:</strong> Farida Jalal delivers a poignant dialogue about Romeo, ending with an insult. This cuts directly to a furious Shahid Kapoor, covered in blood, dual-wielding pistols and firing directly at the camera.</p>
+                    <p><strong>✅ Working:</strong> Farida Jalal's scene provides an emotional and philosophical anchor, her dialogue hinting at Romeo's tragic fate if he pursues love. The immediate cut to Romeo's rage is powerful, contrasting wisdom with raw violence. Shahid's blood-soaked, intense look with two guns is iconic.</p>
+                    <p><strong>❌ Not Working:</strong> Nothing significantly.</p>
+                    <div class="dialogue-box">
+                        <span class="speaker">Dialogue:</span>
+                        Farida Jalal: "Ishq mein aashiq tar jaye, toh Romeo mar jaaye? Chutiya!" (If a lover longs in love, then Romeo should die? Idiot!) (0:56-1:01) - delivered with a mix of wisdom and sharp anger.
+                    </div>
+                </div>
+
+                <div class="segment-card">
+                    <span class="segment-time">1:04-1:15</span>
+                    <h4>Director's Legacy & The Bloody Aftermath – Violent Reckoning & Filmmaker's Mark</h4>
+                    <p><strong>Details:</strong> Shahid Kapoor in the rain, another fight sequence with impactful sound design. Then, a black screen with "FROM THE DIRECTOR OF HAIDER" and "OMKARA" appears, followed by "PRODUCED BY SAJID NADIADWALA." Shahid Kapoor, bloodied, stands in a desolate landscape, looking beaten but resilient.</p>
+                    <p><strong>✅ Working:</strong> Highlighting Vishal Bhardwaj's previous acclaimed works ("Haider," "Omkara") immediately elevates the film's artistic credibility. The final shot of a beaten Romeo suggests a grueling journey and his resilience. The sound of a bell ringing and a "ding" adds to the finality.</p>
+                    <p><strong>❌ Not Working:</strong> The "Produced By" credit sequence feels a bit static after the intense action.</p>
+                    <p><strong>Recommendations:</strong> Perhaps integrate the "Produced By" credit with a more dynamic visual or a quicker fade to black.</p>
+                </div>
+
+                <div class="segment-card">
+                    <span class="segment-time">1:15-1:36</span>
+                    <h4>The Emotional Core & Release Date – Romeo's Muse & The Final Reveal</h4>
+                    <p><strong>Details:</strong> A melancholic song begins. Tripti Dimri is shown in a dark, warm interior, looking wistful, interacting with fish in an aquarium. Shahid Kapoor appears through blinds, looking serious and intense, then the movie title "O' Romeo" appears, broken and distressed. Followed by "INSPIRED BY TRUE EVENTS" and the release date "13TH FEB 2026."</p>
+                    <p><strong>✅ Working:</strong> Tripti Dimri's introduction brings a much-needed emotional anchor, her expressions conveying deep feeling. The song is beautiful and poignant, suggesting the romantic or tragic heart of the story. The broken "O' Romeo" title is visually evocative. The "Inspired by True Events" adds gravitas.</p>
+                    <p><strong>❌ Not Working:</strong> The sudden shift to a romantic song after intense violence, while setting up duality, might feel a little disconnected without more context. The release date in 2026 feels very far off, potentially dampening immediate excitement.</p>
+                    <p><strong>Character Name Correction:</strong> Tripti Dimri (1:16-1:21).</p>
+                    <div class="dialogue-box">
+                        <span class="speaker">Dialogue:</span>
+                        "Hum toh tere hi liye the... tere hi liye toh." (I was only for you... only for you.) (1:17-1:29) - sung with powerful emotion.
+                    </div>
+                    <p><strong>Recommendations:</strong> Given the distant release date, future promos need to continuously build and sustain interest. Consider a shorter teaser now and a more detailed trailer closer to release. The emotional connection between Tripti and Shahid could be a stronger central hook for the romantic audience.</p>
+                </div>
+            </div>
+
+            <!-- Marketing Buzz / Promotion & Branding -->
+            <div id="marketing-buzz" class="tab-content">
+                <h2>🚀 Marketing Buzz: Promotion & Branding Strategy</h2>
+                
+                <div class="analysis-section">
+                    <h3>Genre and Target Audience</h3>
+                    <p><strong>Genre:</strong> Primarily <strong>Action-Thriller</strong> with strong elements of <strong>Dark Romance</strong> and <strong>Crime Drama</strong>. Given Vishal Bhardwaj's track record, there will likely be underlying layers of <strong>Social Commentary</strong> and <strong>Tragedy</strong>. The "Inspired by True Events" tag hints at a Biographical/Gritty Realism angle.</p>
+                    
+                    <h4>Target Audience:</h4>
+                    <ul>
+                        <li><strong>Primary:</strong> Young adults (18-35) interested in gritty action, anti-hero narratives, and stylized violence. Fans of Shahid Kapoor and Vishal Bhardwaj's previous collaborations (especially "Haider," "Kaminey").</li>
+                        <li><strong>Secondary:</strong> Audiences interested in dark romantic thrillers, character-driven dramas, and ensemble casts. Viewers who appreciate films with a strong visual and atmospheric style.</li>
+                    </ul>
+                </div>
+
+                <div class="promo-card">
+                    <h4>1. YouTube Campaign: "The Ballad of Romeo"</h4>
+                    <p><strong>Focus:</strong> Narrative Depth & Emotional Arc</p>
+                    <p><strong>Concept:</strong> A longer-form trailer or a series of mini-teasers that gradually unveil Romeo's motivations, the central conflict, and the emotional stakes. It would balance action with the poignant romantic undertones, using the song "Hum toh tere hi liye the" more prominently.</p>
+                    
+                    <h5>Visual Description:</h5>
+                    <ul>
+                        <li><strong>Opening:</strong> Start with Tripti Dimri's melancholic scene, establishing the emotional core.</li>
+                        <li><strong>Build-up:</strong> Interweave flashes of Romeo's violent past/present with tender or significant moments with the female leads (Tripti, Tamannaah, Disha) and Farida Jalal's wisdom.</li>
+                        <li><strong>Action Integration:</strong> Show key action beats but ensure they are clearly linked to Romeo's character goals or protecting someone.</li>
+                        <li><strong>Climax:</strong> End with Shahid Kapoor's intense emotional expression, perhaps a tear, and a voiceover hinting at his sacrifice or ultimate choice.</li>
+                        <li><strong>Text Overlay:</strong> "A man torn between love and a legacy of blood."</li>
+                    </ul>
+                    
+                    <h5>Script/Caption:</h5>
+                    <ul>
+                        <li><strong>Trailer Voiceover (deep, reflective):</strong> "Every legend has a heart... and every heart has a story. Some are written in blood, others in tears. But all are for love."</li>
+                        <li><strong>Key Dialogue (Farida Jalal):</strong> "Ishq mein aashiq tar jaye, toh Romeo mar jaaye? Chutiya!"</li>
+                        <li><strong>Song Snippet:</strong> "Hum toh tere hi liye the..."</li>
+                        <li><strong>End Title:</strong> O' Romeo - Directed by Vishal Bhardwaj. Inspired by True Events. 13th Feb 2026.</li>
+                    </ul>
+                    
+                    <p><strong>YouTube Description:</strong> "Dive deeper into the untold story of 'O' Romeo'. A man of fire, a heart of gold, and a destiny drenched in blood and passion. From the visionary director Vishal Bhardwaj, witness a tale of love, revenge, and sacrifice unlike any other. #ORomeo #VishalBhardwaj #ShahidKapoor #TrueEvents #LoveAndWar"</p>
+                </div>
+
+                <div class="promo-card">
+                    <h4>2. Instagram/Twitter Campaign: "Unleash the Beast: Romeo's Raw Power"</h4>
+                    <p><strong>Focus:</strong> Action & Anti-Hero Persona</p>
+                    <p><strong>Concept:</strong> Short, punchy, visually dynamic clips (15-30 seconds) optimized for quick consumption. Highlight Shahid Kapoor's transformation, action prowess, and the film's gritty aesthetic. Utilize trending audio clips for Instagram Reels.</p>
+                    
+                    <h5>Visual Description:</h5>
+                    <ul>
+                        <li><strong>Rapid Cuts:</strong> Focus on the most intense action sequences – Shahid fighting in the rain, the cinema hall fight, dual-wielding pistols.</li>
+                        <li><strong>Character Shots:</strong> Quick, impactful close-ups of Shahid Kapoor's fierce expressions, tattoos, and unique cowboy hat look.</li>
+                        <li><strong>Text Overlays:</strong> Use bold, impactful text like "RAW. RUTHLESS. ROMEO." or "THE AGE OF ROMEO IS HERE."</li>
+                        <li><strong>Sound:</strong> Heavily rely on the aggressive, pulsating background score and sharp sound effects from the trailer. Could use the "Kaun shandy laga raha hai, bhenchod!" dialogue as a sound bite.</li>
+                    </ul>
+                    
+                    <h5>Script/Caption:</h5>
+                    <ul>
+                        <li><strong>Instagram Reel/Twitter Video:</strong> A fast-paced montage of Shahid Kapoor's action shots, synced to aggressive music.</li>
+                        <li><strong>Caption (Instagram):</strong> "You thought you knew legends? You were wrong. 🔥 Get ready for the storm. #ORomeo #ShahidKapoor #ActionThriller #VishalBhardwaj #GrittyCinema #ComingSoon"</li>
+                        <li><strong>Caption (Twitter):</strong> "The OG is back! @shahidkapoor in a never-before-seen avatar. This isn't just a movie, it's an experience. #ORomeo #ShahidKapoor #VishalBhardwaj #TrailerAlert"</li>
+                    </ul>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Brand Partnership Recommendations</h3>
+                    <p>Given the gritty aesthetic, brands associated with ruggedness, authenticity, or a classic/vintage appeal could be a good fit:</p>
+                    <ul>
+                        <li><strong>Royal Enfield (Motorcycles):</strong> Aligns with the rugged, classic, anti-hero persona, especially if Romeo rides a bike.</li>
+                        <li><strong>Ray-Ban (Sunglasses):</strong> For a stylish yet tough aesthetic, suitable for Shahid Kapoor's look.</li>
+                        <li><strong>Liberty Coffee Espresso:</strong> Directly seen in the trailer (0:39), which is a clear opportunity for in-film branding and potential co-promotional campaigns ("Start your day the Romeo way...").</li>
+                        <li><strong>Levi's/Diesel (Denim/Apparel):</strong> For the character's attire and overall gritty fashion statement.</li>
+                        <li><strong>Whiskey/Spirits Brand (e.g., Johnnie Walker/Imperial Blue):</strong> For the adult target audience and implied nightlife/underworld settings.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Critic's Lens / SWOT Analysis -->
+            <div id="critics-lens" class="tab-content">
+                <h2>🧠 Critic's Lens: Overall SWOT Analysis</h2>
+                
+                <div class="analysis-section">
+                    <h3>Multimodal Emotion & Dissonance Analysis</h3>
+                    <p>This section analyzes emotions across text, voice, and visuals, highlighting moments of alignment and dissonance.</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h4>Component 1: Textual Emotion (NLP)</h4>
+                    <p><strong>Overall Sentiment:</strong> Mixed, leaning towards Negative/Intense. The dialogues convey anger, challenge, contemplation, and profound sadness.</p>
+                    <ul>
+                        <li><strong>Anger/Aggression:</strong> "Kaun shandy laga raha hai, bhenchod!" (0:15-0:17) - Direct insult, aggressive challenge.</li>
+                        <li><strong>Challenge/Contemplation:</strong> "Romeo marega?" (0:28) - Questions mortality, implies a challenge or a thought experiment.</li>
+                        <li><strong>Boasting/Confidence:</strong> "Hai koi aur jawani?" (0:34) - Arrogant, dares others.</li>
+                        <li><strong>Detachment/Sinister Observation:</strong> "Chak dakk karne laga." (0:39-0:41) - Calm description of a physiological response to something intense, implies a detached, perhaps villainous, perspective.</li>
+                        <li><strong>Wisdom/Exasperation/Anger:</strong> "Ishq mein aashiq tar jaye, toh Romeo mar jaaye? Chutiya!" (0:56-1:01) - Combines profound thought on love with a sharp insult, showing frustration.</li>
+                        <li><strong>Longing/Sadness:</strong> "Hum toh tere hi liye the... tere hi liye toh." (1:17-1:29) - Expresses deep emotional attachment and sorrow.</li>
+                    </ul>
+                </div>
+
+                <div class="analysis-section">
+                    <h4>Component 2: Vocal Tone Emotion (SER)</h4>
+                    <p><strong>Acoustic Features:</strong></p>
+                    <ul>
+                        <li><strong>Shahid Kapoor (0:15-0:17):</strong> High pitch, choppy prosody, high jitter/shimmer. <em>Deduced Emotion:</em> Angry, confrontational, highly agitated.</li>
+                        <li><strong>Shahid Kapoor (0:22-0:23):</strong> High pitch, excited prosody, moderate jitter. <em>Deduced Emotion:</em> Playful, surprised, light-hearted.</li>
+                        <li><strong>Nana Patekar (0:39-0:41):</strong> Low pitch, smooth prosody, low jitter/shimmer. <em>Deduced Emotion:</em> Calm, authoritative, with an underlying sense of menace.</li>
+                        <li><strong>Farida Jalal (0:56-1:01):</strong> Medium pitch, smooth then sharp prosody, low jitter. <em>Deduced Emotion:</em> Concerned, wise, then sharply dismissive/angry.</li>
+                        <li><strong>Singer (1:17-1:29):</strong> Medium-low pitch, smooth, extended prosody, low jitter/shimmer. <em>Deduced Emotion:</em> Melancholic, longing, sorrowful, romantic.</li>
+                    </ul>
+                </div>
+
+                <div class="analysis-section">
+                    <h4>Component 3: Visual Emotion Analysis</h4>
+                    <p><strong>Facial Expressions:</strong></p>
+                    <ul>
+                        <li><strong>Shahid Kapoor:</strong> Brooding (0:24), playful smirk (0:25), wide laugh (0:31, 0:33), intense focus/fury (0:37, 1:02), worn out/resilient (1:10), serious/searching (1:23).</li>
+                        <li><strong>Nana Patekar:</strong> Calm, observant, slightly judgmental (0:39).</li>
+                        <li><strong>Disha Patani:</strong> Seductive, knowing smirk (0:44).</li>
+                        <li><strong>Vikrant Massey:</strong> Cheerful smile (0:46), then hardened, bruised look (0:47).</li>
+                        <li><strong>Tamannaah Bhatia:</strong> Gentle, artistic, curious (0:49-0:50).</li>
+                        <li><strong>Avinash Tiwary:</strong> Fierce, aggressive, challenging (0:53-0:54).</li>
+                        <li><strong>Farida Jalal:</strong> Concerned, empathetic, slightly disappointed (0:56).</li>
+                        <li><strong>Tripti Dimri:</strong> Wistful, melancholic, deep sadness in eyes (1:16-1:20).</li>
+                    </ul>
+                    
+                    <p><strong>Body Language:</strong></p>
+                    <ul>
+                        <li><strong>Shahid Kapoor:</strong> Confident stance (0:14), relaxed in bathtub (0:29), aggressive fighting (0:37), defeated but rising (1:10).</li>
+                        <li><strong>Avinash Tiwary:</strong> Dominant, challenging posture in the bullring (0:53-0:54).</li>
+                        <li><strong>Tripti Dimri:</strong> Gentle, withdrawn, leaning into the aquarium (1:16).</li>
+                    </ul>
+                </div>
+
+                <div class="analysis-section">
+                    <h4>The "Insight" Engine (Fusion & Dissonance)</h4>
+                    
+                    <div class="insight-box">
+                        <h4>0:15-0:17 (Shahid Kapoor's Rage)</h4>
+                        <p><strong>Alignment:</strong> Text ("bhenchod"), Vocal Tone (agitated), Visual (confrontational stance) all align to convey raw anger and aggression. This establishes Romeo's dangerous nature upfront.</p>
+                    </div>
+                    
+                    <div class="insight-box">
+                        <h4>0:22-0:23 (Shahid Kapoor's Playfulness)</h4>
+                        <p><strong>Alignment:</strong> Text ("Bhai, bhai, bhai!"), Vocal Tone (excited), Visual (smirk, light gesture) all align to convey playfulness and light-heartedness. This creates a strong initial dissonance with his previous aggression, establishing his complex, dual nature immediately. This is a deliberate and effective character-building choice.</p>
+                    </div>
+                    
+                    <div class="insight-box">
+                        <h4>0:28 (Romeo's Mortality)</h4>
+                        <p><strong>Alignment:</strong> Text ("Romeo marega?"), Vocal Tone (calm, contemplative), Visual (Shahid sleeping, vulnerable but heavily tattooed) all align to create a sense of ominous questioning and vulnerability juxtaposed with inherent danger.</p>
+                    </div>
+                    
+                    <div class="insight-box">
+                        <h4>0:39-0:41 (Nana Patekar's Observation)</h4>
+                        <p><strong>Alignment:</strong> Text ("Chak dakk karne laga."), Vocal Tone (calm, measured), Visual (observant, steady gaze) all align to convey detached menace and power. Nana Patekar's calm delivery enhances the sinister undertone of his words.</p>
+                    </div>
+                    
+                    <div class="insight-box">
+                        <h4>0:56-1:01 (Farida Jalal's Dialogue)</h4>
+                        <p><strong>Dissonance/Complex Alignment:</strong> Text ("Ishq mein aashiq tar jaye, toh Romeo mar jaaye? Chutiya!") is a mix of profound philosophical thought and a blunt insult. Vocal Tone is initially wise and concerned, then sharp and dismissive. Visual is a gentle, worried face. The "chutiya" at the end creates a sudden, almost comical, but powerful tonal shift from solemnity to blunt frustration. This highlights the practical, no-nonsense wisdom clashing with the romantic ideal. It's an effective use of dissonance to deliver a key character insight.</p>
+                    </div>
+                    
+                    <div class="insight-box">
+                        <h4>1:17-1:29 (Tripti Dimri & Song)</h4>
+                        <p><strong>Alignment:</strong> Text (song lyrics: "Hum toh tere hi liye the..."), Vocal Tone (melancholic, longing), Visual (Tripti's wistful expression, Shahid's serious gaze through blinds) all align to convey deep sorrow, unfulfilled love, and tragic romance. This segment introduces a powerful emotional core, a stark contrast to the preceding violence, but deeply aligned within itself.</p>
+                    </div>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>Overall SWOT Analysis</h3>
+                    <div class="swot-grid">
+                        <div class="swot-card strength">
+                            <h4>Strengths</h4>
+                            <ul>
+                                <li><strong>Visionary Direction:</strong> Vishal Bhardwaj's signature style is evident, promising a high-quality cinematic experience.</li>
+                                <li><strong>Shahid Kapoor's Magnetic Presence:</strong> He embodies the raw, intense anti-hero role perfectly, a known successful collaboration with the director.</li>
+                                <li><strong>Stellar Ensemble Cast:</strong> Nana Patekar, Farida Jalal, and the intriguing female leads add significant weight and promise.</li>
+                                <li><strong>Visually Stunning:</strong> Exceptional cinematography and vibrant world-building create a distinct, atmospheric experience.</li>
+                                <li><strong>Powerful Sound Design & Score:</strong> Drives the emotional and action beats effectively.</li>
+                                <li><strong>Intriguing Duality:</strong> The juxtaposition of violence and romance/vulnerability creates a complex central character.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card weakness">
+                            <h4>Weaknesses</h4>
+                            <ul>
+                                <li><strong>Narrative Ambiguity:</strong> The trailer lacks clear plot stakes and character relationships, which might deter some viewers.</li>
+                                <li><strong>Pacing Inconsistency:</strong> The rapid-fire editing, while exciting, can lead to information overload and emotional disengagement in parts.</li>
+                                <li><strong>Distant Release Date:</strong> Announcing a film for 2026 this far in advance risks losing momentum and audience interest.</li>
+                                <li><strong>Tonal Imbalance in Promo:</strong> Heavily skews towards action, potentially underselling the dramatic/romantic elements hinted at by the title and end song.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card opportunity">
+                            <h4>Opportunities</h4>
+                            <ul>
+                                <li><strong>Targeted Marketing:</strong> The rich material allows for diverse promotional campaigns appealing to different audience segments (action, romance, drama).</li>
+                                <li><strong>Franchise Potential:</strong> A strong anti-hero like Romeo, especially if "inspired by true events," could lead to further stories or adaptations.</li>
+                                <li><strong>Critical Acclaim:</strong> Bhardwaj's films often garner critical praise, boosting the film's reputation.</li>
+                                <li><strong>Social Media Engagement:</strong> The unique aesthetic and character design are highly shareable.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card threat">
+                            <h4>Threats</h4>
+                            <ul>
+                                <li><strong>Audience Fatigue:</strong> The long wait until 2026 could diminish initial excitement.</li>
+                                <li><strong>Mismanaged Expectations:</strong> If the final film doesn't deliver on the grand promises of action and narrative depth, it could disappoint.</li>
+                                <li><strong>Competition:</strong> The extended lead time leaves ample opportunity for other big releases to capture audience attention.</li>
+                                <li><strong>Overexposure:</strong> Releasing too many promos too early could dilute impact.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="analysis-section">
+                    <h3>SWOT Analysis (Emotion & Dissonance)</h3>
+                    <div class="swot-grid">
+                        <div class="swot-card strength">
+                            <h4>Strengths</h4>
+                            <ul>
+                                <li><strong>Effective Duality:</strong> The trailer brilliantly uses dissonance (e.g., Romeo's aggression vs. playfulness) to establish a complex protagonist.</li>
+                                <li><strong>Strong Emotional Anchors:</strong> Moments like Farida Jalal's dialogue and Tripti Dimri's scene provide significant emotional weight.</li>
+                                <li><strong>Visceral Impact:</strong> The alignment of sound, visuals, and textual aggression makes action sequences incredibly impactful.</li>
+                                <li><strong>Intriguing Character Depth:</strong> The use of emotional contrast hints at a rich inner world for Romeo.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card weakness">
+                            <h4>Weaknesses</h4>
+                            <ul>
+                                <li><strong>Potential Confusion:</strong> For some viewers, the rapid shifts in emotional tone might feel jarring rather than complex if the narrative context isn't quickly grasped.</li>
+                                <li><strong>Understated Romantic Element:</strong> While powerful, the emotional/romantic component arrives quite late and subtly compared to the dominant action, potentially underselling a key aspect of the "Romeo" title.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card opportunity">
+                            <h4>Opportunities</h4>
+                            <ul>
+                                <li><strong>Target Emotional Segments:</strong> The strong emotional beats can be used to craft promos specifically appealing to audiences seeking drama and romance.</li>
+                                <li><strong>Deepen Character Investment:</strong> By showcasing Romeo's internal struggles, the trailer can create stronger empathy.</li>
+                            </ul>
+                        </div>
+                        <div class="swot-card threat">
+                            <h4>Threats</h4>
+                            <ul>
+                                <li><strong>Misinterpretation:</strong> The dissonance could be misinterpreted, leading audiences to believe the film lacks a consistent tone.</li>
+                                <li><strong>Narrow Appeal:</strong> If the emotional core isn't balanced with the action, it might fail to capture segments of the audience looking for specific genre elements.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Behind the Cut / Hidden Insights -->
+            <div id="behind-cut" class="tab-content">
+                <h2>🔍 Behind the Cut: Hidden Insights & Deeper Meanings</h2>
+                
+                <div class="insight-box">
+                    <h4>The Name "Romeo"</h4>
+                    <p>The most overt symbolism. "Romeo" traditionally evokes passionate, tragic love. Its juxtaposition with the brutal, almost animalistic violence of Shahid Kapoor's character suggests a <strong>deconstruction or reinterpretation of the classic romantic archetype</strong>. Is he a lover forced into violence, or a violent man trying to find love? The Farida Jalal dialogue directly addresses this duality, suggesting love is deadly for this Romeo.</p>
+                </div>
+
+                <div class="insight-box">
+                    <h4>Fish/Aquarium Motif (0:06, 1:16)</h4>
+                    <p>The goldfish are often seen as symbols of <strong>good luck, freedom, or fragile beauty</strong>. Their appearance in close-ups, especially with Tripti Dimri, could symbolize a dream of escape, a lost innocence, or a trapped beauty that Romeo yearns for or protects. The red fish (0:06) might be a subtle foreshadowing of blood or passion.</p>
+                </div>
+
+                <div class="insight-box">
+                    <h4>The Cowboy Hat & Tattoos</h4>
+                    <p>These are strong visual markers. The cowboy hat suggests a <strong>rogue, a man of the frontier, a law unto himself</strong> – an Indian "Western" anti-hero. The extensive tattoos imply a past, stories etched onto his skin, and a commitment to a certain lifestyle or identity.</p>
+                </div>
+
+                <div class="insight-box">
+                    <h4>The Painting (0:08)</h4>
+                    <p>A man with long hair, possibly a snake, and crescent moons. This could symbolize a <strong>mystical, dark, or ancient power</strong> at play, or a psychological aspect of Romeo's character – perhaps a self-portrait of his inner demons or a representation of a cult/group he's involved with.</p>
+                </div>
+
+                <div class="insight-box">
+                    <h4>"Inspired by True Events"</h4>
+                    <p>This disclaimer is significant for a Vishal Bhardwaj film, known for his adaptations of classics. It <strong>grounds the fantastical elements in a harsh reality</strong>, suggesting a raw, perhaps even docu-drama style take on a real-life figure or incident. This adds a layer of depth and seriousness beyond just action.</p>
+                </div>
+
+                <div class="insight-box">
+                    <h4>The Bullring (0:51)</h4>
+                    <p>This setting is deeply symbolic of <strong>confrontation, spectacle, ritualized violence, and the ultimate test of man against beast</strong>. It could represent Romeo's personal arena of struggle, or a literal event in the film that defines his character.</p>
+                </div>
+
+                <div class="insight-box">
+                    <h4>Director's References ("Haider," "Omkara")</h4>
+                    <p>These are not just credits; they are a <strong>promise of a certain quality</strong>, a dark, Shakespearean depth, and intense performances. They implicitly suggest that "O' Romeo" will be more than just a typical action film.</p>
+                </div>
+            </div>
+
+            <!-- Director's Call / Action Items -->
+            <div id="directors-call" class="tab-content">
+                <h2>🎯 Director's Call: Actionable Insights (What to Fix)</h2>
+                
+                <div class="action-item">
+                    <div class="action-number">1</div>
+                    <div>
+                        <strong>Develop a Phased Promotional Strategy:</strong> Given the 2026 release, prioritize an initial "mood-setter" campaign (like this trailer), then move to character-focused teasers, followed by narrative-driven trailers closer to the release. Avoid over-saturating the market too early.
+                    </div>
+                </div>
+                
+                <div class="action-item">
+                    <div class="action-number">2</div>
+                    <div>
+                        <strong>Clarify Romeo's Motivations:</strong> Future trailers or character spotlights should subtly answer "Why?" for Romeo. Is it revenge for a past wrong, a fight for love, or a struggle for power? A clearer hook will drive deeper emotional investment.
+                    </div>
+                </div>
+                
+                <div class="action-item">
+                    <div class="action-number">3</div>
+                    <div>
+                        <strong>Showcase the Emotional Core Earlier:</strong> While the end song is beautiful, its impact is somewhat diluted by the preceding barrage of violence. Integrate moments of emotional vulnerability or the romantic connection earlier in subsequent promos to balance the film's duality.
+                    </div>
+                </div>
+                
+                <div class="action-item">
+                    <div class="action-number">4</div>
+                    <div>
+                        <strong>Character Relationship Teasers:</strong> Release short, impactful teasers (15-30 seconds) focusing on the interactions between Romeo and individual supporting characters (e.g., Romeo and Tripti, Romeo and Nana Patekar, Romeo and Farida Jalal) to establish relationships and hint at subplots.
+                    </div>
+                </div>
+                
+                <div class="action-item">
+                    <div class="action-number">5</div>
+                    <div>
+                        <strong>Leverage "Inspired by True Events" More:</strong> Create content that delves into the "true events" aspect, perhaps through short documentary-style clips or social media posts that build intrigue around the historical context without giving away the plot.
+                    </div>
+                </div>
+                
+                <div class="action-item">
+                    <div class="action-number">6</div>
+                    <div>
+                        <strong>Optimize Social Media Content for Platform:</strong>
+                        <ul>
+                            <li><strong>YouTube:</strong> Longer, narrative-heavy trailers, behind-the-scenes content on Vishal Bhardwaj's process, character featurettes.</li>
+                            <li><strong>Instagram:</strong> Visually striking stills, short action clips, "mood" reels with trending audio, character aesthetic spotlights (e.g., "Shahid's Tattoo Journey," "The Cowboy Look").</li>
+                            <li><strong>Twitter:</strong> Engaging questions, fan polls, direct interaction with cast/crew, news updates, witty dialogue snippets.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="action-item">
+                    <div class="action-number">7</div>
+                    <div>
+                        <strong>Consider a Brand Partnership for Product Placement:</strong> Given the gritty aesthetic, brands associated with ruggedness, authenticity, or a classic/vintage appeal could be a good fit.
+                        <ul>
+                            <li><strong>Royal Enfield (Motorcycles):</strong> Aligns with the rugged, classic, anti-hero persona, especially if Romeo rides a bike.</li>
+                            <li><strong>Ray-Ban (Sunglasses):</strong> For a stylish yet tough aesthetic, suitable for Shahid Kapoor's look.</li>
+                            <li><strong>Liberty Coffee Espresso:</strong> Directly seen in the trailer (0:39), which is a clear opportunity for in-film branding and potential co-promotional campaigns ("Start your day the Romeo way...").</li>
+                            <li><strong>Levi's/Diesel (Denim/Apparel):</strong> For the character's attire and overall gritty fashion statement.</li>
+                            <li><strong>Whiskey/Spirits Brand (e.g., Johnnie Walker/Imperial Blue):</strong> For the adult target audience and implied nightlife/underworld settings.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="action-item">
+                    <div class="action-number">8</div>
+                    <div>
+                        <strong>Re-evaluate the 2026 Release Strategy:</strong> While a long lead time can build anticipation, it's exceptionally long. The team should ensure continuous engagement throughout this period to prevent audience fatigue. A strong drip-feed of content will be essential.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Watch Trailer -->
+            <div id="watch-trailer" class="tab-content">
+                <h2>▶️ Watch the Trailer</h2>
+                <div class="video-container">
+                    <a class="youtube-button" href="https://www.youtube.com/watch?v=OCzMAfyisTM" target="_blank" rel="noopener noreferrer">
+                        <span class="youtube-icon">▶️</span>
+                        Watch "O' Romeo" Official Trailer on YouTube
+                    </a>
+                    <p style="margin-top: 30px; color: #888;">
+                        <strong>Release Date:</strong> 13th February 2026<br>
+                        <strong>Director:</strong> Vishal Bhardwaj<br>
+                        <strong>Producer:</strong> Sajid Nadiadwala<br>
+                        <strong>Cast:</strong> Shahid Kapoor, Nana Patekar, Tripti Dimri, Disha Patani, Tamannaah Bhatia, Vikrant Massey, Avinash Tiwary, Farida Jalal
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="logo-container">
+                <div class="cube">
+                    <div class="cube-face front">3D</div>
+                    <div class="cube-face back">AI</div>
+                    <div class="cube-face left">i</div>
+                    <div class="cube-face right">3</div>
+                    <div class="cube-face top">🎬</div>
+                    <div class="cube-face bottom">D</div>
+                </div>
+            </div>
+            <h3>insights3D | Trailer Intelligence</h3>
+            <p style="color: #999;">Data-Driven. Digital. Decoded by AI.</p>
+            <p style="margin-top: 10px;">Contact: <a href="mailto:aneesh@insights3d.com">aneesh@insights3d.com</a> | <a href="mailto:joydip@insights3d.com">joydip@insights3d.com</a></p>
+        </div>
+    </div>
+
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tabbuttons;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active");
+            }
+            tabbuttons = document.getElementsByClassName("tab-button");
+            for (i = 0; i < tabbuttons.length; i++) {
+                tabbuttons[i].classList.remove("active");
+            }
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+</html>
